@@ -92,14 +92,6 @@ content:
       default:
         sort: dia
         order: desc
-    actions:
-      - name: atualizar-previa-devocional
-        label: Atualizar prévia
-        scope: entry
-        workflow: solicitar-previa.yml
-        ref: current
-        cancelable: true
-        confirm: false
     fields:
       - name: ano
         label: Ano
@@ -212,11 +204,3 @@ settings:
       update: "Atualizar {path} pelo painel"
       delete: "Excluir {path} pelo painel"
       rename: "Renomear {oldPath} para {newPath} pelo painel"
-
-actions:
-  - name: atualizar-previa-online
-    label: Atualizar prévia online
-    workflow: solicitar-previa.yml
-    ref: current
-    cancelable: true
-    confirm: false
