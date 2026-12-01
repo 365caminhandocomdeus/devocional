@@ -15,14 +15,6 @@ on:
       - "package-lock.json"
       - ".pages.yml"
       - ".github/workflows/solicitar-previa.yml"
-  workflow_dispatch:
-    inputs:
-      payload:
-        description: Contexto enviado pelo Pages CMS
-        required: false
-        default: "{}"
-        type: string
-
 permissions:
   contents: write
 
